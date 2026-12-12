@@ -1,3 +1,4 @@
+
 ---
 ---
 
@@ -31,8 +32,12 @@
     "syntax",
 
     "layout/forms",
+    "layout/page",
+    "layout/archive",
+    "layout/sidebar"
+;
 
-   /* Square profile photograph */
+/* Square profile photograph */
 .author__avatar img {
   border-radius: 0;
   padding: 0;
@@ -42,11 +47,6 @@
   aspect-ratio: 1 / 1;
   object-fit: cover;
 }
-
-    "layout/page",
-    "layout/archive",
-    "layout/sidebar"
-;
 
 /* Typography and spacing */
 body {
