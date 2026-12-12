@@ -9,7 +9,7 @@ redirect_from:
 
 I am a doctoral student in Quantitative, Qualitative, and Psychometric Methods at the [University of Nebraska–Lincoln](https://www.unl.edu/). I hold a master's degree in Clinical Psychology from Southern Illinois University Edwardsville and a bachelor's degree in Psychology and Behavioral Studies from Ekiti State University, Nigeria.
 
-My research interests span substance use, mental health, psychological measurement, and computational methods. I am interested in the application of artificial intelligence and machine learning in behavioral health screening, assessment, and treatment. My interests also include responsible AI, algorithmic fairness, bias in predictive models, measurement invariance, and the reliability of AI-driven decisions across different populations.
+My research interests are at the intersection of psychology, quantitative methods, and artificial intelligence. I am interested in psychological measurement, statistical modeling, and the use of machine learning to analyze multimodal data to better understand human behavior and mental health. My interests also include the development and evaluation of AI systems in healthcare, particularly their reliability, fairness, explainability, and performance across different populations.
 
 ---
 
